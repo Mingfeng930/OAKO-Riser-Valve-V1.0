@@ -202,7 +202,7 @@ int main(void)
   while(1)
   {
     /* add user code begin 3 */
-
+    delay_ms(1000);
     /* add user code end 3 */
   }
 }
