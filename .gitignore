@@ -1,0 +1,40 @@
+# Keil MDK-ARM build outputs
+*.o
+*.d
+*.axf
+*.bin
+*.hex
+*.htm
+*.map
+*.lst
+*.crf
+*.iex
+*.dep
+*.scvd
+*.dbgconf
+build_log.htm
+
+# Keil MDK-ARM directories
+project/MDK_V5/objects/
+project/MDK_V5/listings/
+project/MDK_V5/RTE/
+
+# Keil user-specific files
+*.uvguix.*
+*.uvoptx
+*.bak
+
+# AT Workbench temp files
+*.ATWP.tmp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
